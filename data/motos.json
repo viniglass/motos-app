@@ -1,0 +1,28 @@
+{
+  "motos": [
+    {
+      "id": 1,
+      "marca": "Sport Fly",
+      "modelo": "Future",
+      "ano": null,
+      "consumo": 70,
+      "valor": 150000,
+      "imagem": "/uploads/moto-1775052395328-916328600.jpg",
+      "created_at": "2026-04-01T14:06:35.360Z",
+      "updated_at": "2026-04-01T14:06:35.360Z"
+    },
+    {
+      "id": 2,
+      "marca": "Yamaha",
+      "modelo": "TDM 850",
+      "ano": 2002,
+      "consumo": 18,
+      "valor": 20000,
+      "imagem": "/uploads/moto-1775052463963-11732634.jpg",
+      "created_at": "2026-04-01T14:07:43.963Z",
+      "updated_at": "2026-04-01T14:08:18.847Z"
+    }
+  ],
+  "nextId": 3,
+  "ultimaAtualizacao": "2026-04-01T14:08:18.847Z"
+}
